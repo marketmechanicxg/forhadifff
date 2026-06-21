@@ -109,7 +109,7 @@
 
 .letter__panel.is-open {
   opacity: 1;
-  max-height: 1400px;
+  max-height: 30000px;
   transform: translateY(0);
 }
 
@@ -127,6 +127,9 @@
   font-size: var(--fs-body-lg);
   line-height: var(--lh-relaxed);
   color: var(--c-foam-dim);
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  word-break: break-word;
 }
 
 .letter__body p { margin-bottom: var(--sp-4); }
